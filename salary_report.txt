@@ -1,0 +1,12 @@
+== SALARY REPORT ==
+ Avarage Salary: 3316.67
+
+ Highest Salary:
+ Maria - IT - 4500.00
+
+ Lowest Salary:
+ Alex - IT - 2500.00
+
+ Employees with higher than average salary:
+ Maria - IT - 4500.00
+ Kate - Sales - 3900.00
